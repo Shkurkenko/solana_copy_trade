@@ -1,0 +1,19 @@
+[package]
+name = "solana-copy-dryrun"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+yellowstone-grpc-client = "10"
+yellowstone-grpc-proto = "10"
+tonic = "0.11"
+anyhow = "1"
+prost-types = "0.12"
+solana-client = "2.0"
+solana-sdk = "2.0"
+solana-transaction-status = "2.0"
+tokio = { version = "1", features = ["full"] }
+log = "0.4"
+env_logger = "0.11"
+futures-util = "0.3"
+dotenv = "0.15"
